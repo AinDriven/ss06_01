@@ -285,6 +285,7 @@ body {
 
 .date-field-prefix {
   color: var(--text-secondary);
+  margin-right: 4px;
 }
 
 .date-field-value {
